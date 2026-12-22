@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FED7AA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FED7AA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="650" cy="90" r="140" fill="url(#glow)"/>
+  <circle cx="140" cy="390" r="180" fill="#FFFFFF" fill-opacity="0.08"/>
+  <!-- Atom orbits -->
+  <g transform="translate(560,225)" stroke="#FFF7ED" stroke-width="4" fill="none" opacity="0.9">
+    <ellipse rx="115" ry="42" transform="rotate(0)"/>
+    <ellipse rx="115" ry="42" transform="rotate(60)"/>
+    <ellipse rx="115" ry="42" transform="rotate(120)"/>
+    <circle r="18" fill="#FED7AA" stroke="none"/>
+    <circle cx="115" cy="0" r="8" fill="#FFFFFF" stroke="none"/>
+    <circle cx="-58" cy="100" r="8" fill="#FFFFFF" stroke="none"/>
+    <circle cx="-58" cy="-100" r="8" fill="#FFFFFF" stroke="none"/>
+  </g>
+  <!-- Flask -->
+  <g transform="translate(170,130)">
+    <path d="M55 0 H95 V75 L145 190 Q152 210 130 210 H20 Q-2 210 5 190 L55 75 Z" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="5"/>
+    <path d="M35 135 H115 L140 190 Q144 202 128 202 H22 Q6 202 10 190 Z" fill="#FED7AA" fill-opacity="0.85"/>
+    <circle cx="62" cy="165" r="9" fill="#FFFFFF"/>
+    <circle cx="88" cy="150" r="6" fill="#FFFFFF"/>
+    <circle cx="75" cy="95" r="7" fill="#FED7AA"/>
+  </g>
+  <text x="54" y="84" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="38" font-weight="800">Annual Science</text>
+  <text x="54" y="128" fill="#FED7AA" font-family="Segoe UI, sans-serif" font-size="38" font-weight="800">Exhibition</text>
+  <text x="54" y="395" fill="#FFF7ED" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600" opacity="0.9">EventSchool • Academic Innovation</text>
+</svg>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register — EventSchool | School Event Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <button id="authThemeBtn" class="icon-btn auth-theme-toggle" title="Toggle Light/Dark Mode">
+    <i class="fa-solid fa-moon"></i>
+  </button>
+
+  <main class="auth-page">
+    <section class="auth-visual">
+      <div class="auth-brand">
+        <div class="brand-mark"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div>
+          <h2>EventSchool</h2>
+          <span>WD-SCH-005 • Data Alcott Systems</span>
+        </div>
+      </div>
+
+      <div class="auth-hero">
+        <h1>Join the School Event Coordination Team.</h1>
+        <p>
+          Create a simulated demo account and pick your role to explore role-based navigation
+          across EventSchool's management modules.
+        </p>
+        <div class="auth-features">
+          <div class="auth-feature"><i class="fa-solid fa-shield-halved"></i> <strong>Admin:</strong> Full access to all modules &amp; settings</div>
+          <div class="auth-feature"><i class="fa-solid fa-clipboard-user"></i> <strong>Coordinator:</strong> Events, schedules, budget &amp; reports</div>
+          <div class="auth-feature"><i class="fa-solid fa-hands-helping"></i> <strong>Volunteer:</strong> Events, check-ins, schedules &amp; tasks</div>
+        </div>
+      </div>
+
+      <div class="auth-footer-note">
+        Student Code: DAS-SCH-005 &nbsp;|&nbsp; Frontend Demo Application
+      </div>
+    </section>
+
+    <section class="auth-form-panel">
+      <div class="auth-card">
+        <div class="auth-card-header">
+          <h2>Create Account</h2>
+          <p>Register for a simulated EventSchool workspace</p>
+        </div>
+
+        <div class="demo-notice">
+          <i class="fa-solid fa-triangle-exclamation mt-1"></i>
+          <span>Frontend-only demo registration stored in your browser's LocalStorage. Do not enter real passwords.</span>
+        </div>
+
+        <form id="registerForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="regName">Full Name</label>
+            <div class="input-icon-wrap">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="regName" class="form-control" placeholder="Enter your full name" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regEmail">Email Address</label>
+            <div class="input-icon-wrap">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" id="regEmail" class="form-control" placeholder="you@school.edu" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regRole">Role</label>
+            <div class="input-icon-wrap">
+              <i class="fa-solid fa-user-tag"></i>
+              <select id="regRole" class="form-control" required>
+                <option value="Admin">Admin</option>
+                <option value="Coordinator" selected>Coordinator</option>
+                <option value="Volunteer">Volunteer</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regPassword">Password</label>
+            <div class="input-icon-wrap">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="regPassword" class="form-control" placeholder="Minimum 6 characters" required>
+              <button type="button" class="toggle-pw" data-target="regPassword" aria-label="Toggle password">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regConfirmPassword">Confirm Password</label>
+            <div class="input-icon-wrap">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="regConfirmPassword" class="form-control" placeholder="Re-enter your password" required>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary auth-submit">
+            <i class="fa-solid fa-user-plus"></i> Create Account
+          </button>
+        </form>
+
+        <p class="auth-switch">
+          Already have an account? <a href="login.html">Sign in</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
